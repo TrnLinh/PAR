@@ -28,7 +28,7 @@ export default function Slide14DijkstraWeaknesses() {
     <SlideContainer>
       <div className="flex flex-col items-center gap-10 max-w-5xl w-full">
         <AnimatedReveal>
-          <h2 className="text-5xl md:text-6xl font-black uppercase tracking-tighter text-center">
+          <h2 className="text-6xl font-black uppercase tracking-tighter text-center">
             {"Dijkstra's "}<span className="text-[#D02020]">Weaknesses</span>
           </h2>
         </AnimatedReveal>

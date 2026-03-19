@@ -28,7 +28,7 @@ export default function Slide18WhyPARMatters() {
       <div className='flex flex-col items-center gap-5 max-w-6xl w-full'>
         <AnimatedReveal>
           <div className='text-center space-y-3'>
-            <h2 className='text-5xl md:text-6xl font-black uppercase tracking-tighter'>
+            <h2 className='text-6xl font-black uppercase tracking-tighter'>
               Why <span className='text-[#1040C0]'>Flood Fill</span>
               <span className='text-[#121212]/30'> and </span>
               <span className='text-[#F0C020]'>Dijkstra</span>
@@ -47,7 +47,7 @@ export default function Slide18WhyPARMatters() {
                 {floodFillPoints.map((point) => (
                   <li
                     key={point}
-                    className='flex items-start gap-3 text-[0.97rem] md:text-[1rem] font-semibold text-[#121212]/72 leading-relaxed'
+                    className='flex items-start gap-3 text-[1rem] font-semibold text-[#121212]/72 leading-relaxed'
                   >
                     <span className='mt-2 h-2.5 w-2.5 shrink-0 border-2 border-[#121212] bg-[#1040C0]' />
                     <span>{point}</span>
@@ -66,7 +66,7 @@ export default function Slide18WhyPARMatters() {
                 {dijkstraPoints.map((point) => (
                   <li
                     key={point}
-                    className='flex items-start gap-3 text-[0.97rem] md:text-[1rem] font-semibold text-[#121212]/72 leading-relaxed'
+                    className='flex items-start gap-3 text-[1rem] font-semibold text-[#121212]/72 leading-relaxed'
                   >
                     <span className='mt-2 h-2.5 w-2.5 shrink-0 border-2 border-[#121212] bg-[#F0C020]' />
                     <span>{point}</span>
@@ -82,7 +82,7 @@ export default function Slide18WhyPARMatters() {
             <p className='text-xs uppercase tracking-[0.22em] font-black text-[#D02020]'>
               Why PAR Students Should Care
             </p>
-            <ul className='mt-3 grid grid-cols-1 md:grid-cols-3 gap-3'>
+            <ul className='mt-3 grid grid-cols-3 gap-3'>
               {parTakeaways.map((point) => (
                 <li
                   key={point}

@@ -32,13 +32,13 @@ export default function Slide11DijkstraHow() {
     <SlideContainer>
       <div className='flex flex-col items-center gap-8 max-w-6xl w-full'>
         <AnimatedReveal>
-          <h2 className='text-5xl md:text-6xl font-black uppercase tracking-tighter text-center'>
+          <h2 className='text-6xl font-black uppercase tracking-tighter text-center'>
             {"Dijkstra's: "}
             <span className='text-[#F0C020]'>How It Works</span>
           </h2>
         </AnimatedReveal>
 
-        <div className='grid grid-cols-1 md:grid-cols-2 gap-8 w-full mt-2'>
+        <div className='grid grid-cols-2 gap-8 w-full mt-2'>
           <div className='flex flex-col gap-5'>
             <StaggerContainer
               className='flex flex-col gap-3'
@@ -54,7 +54,7 @@ export default function Slide11DijkstraHow() {
                     >
                       {s.num}
                     </div>
-                    <p className='text-lg md:text-xl font-bold'>{s.text}</p>
+                    <p className='text-xl font-bold'>{s.text}</p>
                   </div>
                 </StaggerItem>
               ))}
@@ -75,7 +75,7 @@ export default function Slide11DijkstraHow() {
           </div>
 
           <AnimatedReveal delay={0.4} direction='right'>
-            <div className='code-block text-base md:text-lg leading-relaxed h-full'>
+            <div className='code-block text-lg leading-relaxed h-full'>
               <p className='text-[#121212]/30 mb-3 text-sm font-bold uppercase tracking-wider'>
                 // Pseudocode
               </p>

@@ -12,19 +12,19 @@ export default function Slide01Title() {
 
       <div className="relative z-10 flex flex-col items-center text-center gap-8">
         <AnimatedReveal delay={0.2}>
-          <h1 className="text-6xl md:text-7xl lg:text-8xl font-black uppercase tracking-tighter leading-[0.9]">
+          <h1 className="text-7xl lg:text-8xl font-black uppercase tracking-tighter leading-[0.9]">
             <span className="text-[#1040C0]">Flood Fill</span>
             <span className="text-[#121212]/30 mx-4">vs.</span>
             <span className="text-[#F0C020]">Dijkstra</span>
           </h1>
         </AnimatedReveal>
         <AnimatedReveal delay={0.5}>
-          <p className="text-2xl md:text-3xl text-[#121212]/60 font-bold uppercase tracking-wider max-w-4xl">
+          <p className="text-3xl text-[#121212]/60 font-bold uppercase tracking-wider max-w-4xl">
             in Micromouse
           </p>
         </AnimatedReveal>
         <AnimatedReveal delay={0.8}>
-          <p className="text-lg md:text-xl text-[#121212]/40 max-w-3xl leading-relaxed font-medium">
+          <p className="text-xl text-[#121212]/40 max-w-3xl leading-relaxed font-medium">
             How autonomous maze-solving robots explore, learn, and sprint
           </p>
         </AnimatedReveal>

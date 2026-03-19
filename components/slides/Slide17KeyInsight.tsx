@@ -23,7 +23,7 @@ export default function Slide17KeyInsight() {
       <div className='flex flex-col items-center gap-5 max-w-6xl w-full'>
         <AnimatedReveal>
           <div className='text-center space-y-3'>
-            <h2 className='text-5xl md:text-6xl font-black uppercase tracking-tighter'>
+            <h2 className='text-6xl font-black uppercase tracking-tighter'>
               Why Micromouse Is Important
               <span className='block text-[#1040C0]'>
                 to Autonomous Robotics
@@ -34,7 +34,7 @@ export default function Slide17KeyInsight() {
 
         <AnimatedReveal delay={0.2} className='w-full'>
           <div className='w-full p-4 border-4 border-[#121212] bg-white shadow-[6px_6px_0px_0px_#121212]'>
-            <p className='text-lg md:text-xl font-semibold leading-relaxed text-[#121212]/75'>
+            <p className='text-xl font-semibold leading-relaxed text-[#121212]/75'>
               Micromouse is a compact benchmark for autonomous mobile robotics.
             </p>
           </div>
@@ -54,7 +54,7 @@ export default function Slide17KeyInsight() {
                   {autonomyPipeline.map((item) => (
                     <li
                       key={item}
-                      className='flex items-start gap-3 text-[0.96rem] md:text-[1rem] font-medium text-[#121212]/70 leading-relaxed'
+                      className='flex items-start gap-3 text-[1rem] font-medium text-[#121212]/70 leading-relaxed'
                     >
                       <span className='mt-2 h-2.5 w-2.5 shrink-0 border-2 border-[#121212] bg-[#1040C0]' />
                       <span>{item}</span>

@@ -12,12 +12,12 @@ export default function Slide10DijkstraOverview() {
           </p>
         </AnimatedReveal>
         <AnimatedReveal delay={0.15}>
-          <h2 className='text-6xl md:text-7xl font-black uppercase tracking-tighter text-[#F0C020]'>
+          <h2 className='text-7xl font-black uppercase tracking-tighter text-[#F0C020]'>
             {"Dijkstra's Algorithm"}
           </h2>
         </AnimatedReveal>
         <AnimatedReveal delay={0.4}>
-          <p className='text-2xl md:text-3xl text-[#121212]/60 font-medium max-w-3xl leading-relaxed'>
+          <p className='text-3xl text-[#121212]/60 font-medium max-w-3xl leading-relaxed'>
             A foundational{" "}
             <span className='text-[#121212] font-bold'>
               shortest-path algorithm
@@ -30,9 +30,9 @@ export default function Slide10DijkstraOverview() {
         </AnimatedReveal>
 
         <AnimatedReveal delay={0.55}>
-          <div className='grid grid-cols-1 md:grid-cols-2 gap-4 w-full'>
+          <div className='grid grid-cols-2 gap-4 w-full'>
             <div className='p-5 bg-white border-4 border-[#121212] shadow-[6px_6px_0px_0px_#121212] text-left'>
-              <p className='text-lg md:text-xl text-[#121212]/75 font-medium leading-relaxed'>
+              <p className='text-xl text-[#121212]/75 font-medium leading-relaxed'>
                 Dijkstra&apos;s algorithm is one of the most famous and
                 foundational algorithms in computer science. In Micromouse, it
                 is the mathematical brain used to find the shortest path from
@@ -40,7 +40,7 @@ export default function Slide10DijkstraOverview() {
               </p>
             </div>
             <div className='p-5 bg-white border-4 border-[#121212] shadow-[6px_6px_0px_0px_#121212] text-left'>
-              <p className='text-lg md:text-xl text-[#121212]/75 font-medium leading-relaxed'>
+              <p className='text-xl text-[#121212]/75 font-medium leading-relaxed'>
                 The maze is modeled as a grid graph where each open cell is a
                 node, each passage is an edge, and each edge has a cost. The
                 algorithm keeps track of the shortest known distance to every

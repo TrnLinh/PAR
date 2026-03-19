@@ -23,7 +23,7 @@ export default function Slide03WhyHard() {
     <SlideContainer>
       <div className="flex flex-col items-center text-center gap-10 max-w-5xl">
         <AnimatedReveal>
-          <h2 className="text-5xl md:text-6xl font-black uppercase tracking-tighter">
+          <h2 className="text-6xl font-black uppercase tracking-tighter">
             Why is this <span className="text-[#D02020]">hard</span>?
           </h2>
         </AnimatedReveal>
@@ -38,7 +38,7 @@ export default function Slide03WhyHard() {
                 >
                   {c.icon}
                 </div>
-                <p className="text-xl md:text-2xl font-bold">{c.text}</p>
+                <p className="text-2xl font-bold">{c.text}</p>
               </div>
             </StaggerItem>
           ))}

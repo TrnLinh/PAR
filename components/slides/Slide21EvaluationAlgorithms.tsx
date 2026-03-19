@@ -44,7 +44,7 @@ function SectionList({
         {items.map((item) => (
           <li
             key={item}
-            className='flex items-start gap-3 text-[0.95rem] md:text-[0.98rem] font-semibold text-[#121212]/72 leading-relaxed'
+            className='flex items-start gap-3 text-[0.98rem] font-semibold text-[#121212]/72 leading-relaxed'
           >
             <span
               className='mt-2 h-2.5 w-2.5 shrink-0 border-2 border-[#121212]'
@@ -64,7 +64,7 @@ export default function Slide21EvaluationAlgorithms() {
       <div className='flex flex-col items-center gap-5 max-w-6xl w-full'>
         <AnimatedReveal>
           <div className='text-center space-y-3'>
-            <h2 className='text-5xl md:text-6xl font-black uppercase tracking-tighter'>
+            <h2 className='text-6xl font-black uppercase tracking-tighter'>
               Evaluation of
               <span className='block'>
                 <span className='text-[#1040C0]'>Flood Fill</span>

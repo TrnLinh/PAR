@@ -36,7 +36,7 @@ export default function Slide19Takeaways() {
     <SlideContainer>
       <div className='flex flex-col items-center gap-8 max-w-5xl w-full'>
         <AnimatedReveal>
-          <h2 className='text-5xl md:text-6xl font-black uppercase tracking-tighter text-center'>
+          <h2 className='text-6xl font-black uppercase tracking-tighter text-center'>
             Implementation <span className='text-[#1040C0]'>Takeaways</span>
           </h2>
         </AnimatedReveal>

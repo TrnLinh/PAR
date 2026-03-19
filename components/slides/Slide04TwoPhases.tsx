@@ -8,12 +8,12 @@ export default function Slide04TwoPhases() {
     <SlideContainer>
       <div className="flex flex-col items-center gap-10 max-w-6xl w-full">
         <AnimatedReveal>
-          <h2 className="text-5xl md:text-6xl font-black uppercase tracking-tighter text-center">
+          <h2 className="text-6xl font-black uppercase tracking-tighter text-center">
             Two Phases of <span className="text-[#1040C0]">Micromouse</span>
           </h2>
         </AnimatedReveal>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 w-full mt-4">
+        <div className="grid grid-cols-2 gap-6 w-full mt-4">
           <AnimatedReveal delay={0.3} direction="left">
             <div className="flex flex-col items-center gap-5 p-8 bg-[#1040C0] border-4 border-[#121212] shadow-[8px_8px_0px_0px_#121212] h-full text-white">
               <div className="w-16 h-16 rounded-full border-4 border-white flex items-center justify-center">

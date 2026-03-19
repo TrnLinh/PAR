@@ -92,12 +92,12 @@ export default function Slide15Comparison() {
       <div className='flex flex-col items-center gap-5 max-w-[1400px] w-full'>
         <AnimatedReveal>
           <div className='text-center space-y-3'>
-            <h2 className='text-5xl md:text-6xl font-black uppercase tracking-tighter'>
+            <h2 className='text-6xl font-black uppercase tracking-tighter'>
               <span className='text-[#1040C0]'>Flood Fill</span>
               <span className='text-[#121212]/30 mx-3'>vs.</span>
               <span className='text-[#F0C020]'>{"Dijkstra's"}</span>
             </h2>
-            <p className='max-w-4xl text-base md:text-lg text-[#121212]/60 font-medium leading-relaxed'>
+            <p className='max-w-4xl text-lg text-[#121212]/60 font-medium leading-relaxed'>
               Flood Fill is better during exploration because it updates quickly
               as new walls are discovered, while Dijkstra is better for the
               final run because it computes the most precise optimal path once
@@ -136,7 +136,7 @@ export default function Slide15Comparison() {
                         i % 2 === 0 ? "bg-white" : "bg-[#F7F7F7]"
                       }`}
                     >
-                      <td className='p-3 align-top text-[0.8rem] md:text-[0.84rem] leading-snug font-black uppercase tracking-wide text-[#121212]/70 border-r-2 border-[#121212]'>
+                      <td className='p-3 align-top text-[0.84rem] leading-snug font-black uppercase tracking-wide text-[#121212]/70 border-r-2 border-[#121212]'>
                         {row.label}
                       </td>
                       <td
@@ -149,7 +149,7 @@ export default function Slide15Comparison() {
                         }`}
                       >
                         <p
-                          className={`text-[0.78rem] md:text-[0.84rem] leading-snug font-semibold ${
+                          className={`text-[0.84rem] leading-snug font-semibold ${
                             row.winner === "flood"
                               ? "text-[#1040C0]"
                               : "text-[#121212]/65"
@@ -168,7 +168,7 @@ export default function Slide15Comparison() {
                         }`}
                       >
                         <p
-                          className={`text-[0.78rem] md:text-[0.84rem] leading-snug font-semibold ${
+                          className={`text-[0.84rem] leading-snug font-semibold ${
                             row.winner === "dijkstra"
                               ? "text-[#121212]"
                               : "text-[#121212]/65"

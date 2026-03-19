@@ -12,12 +12,12 @@ export default function Slide05FloodFillOverview() {
           </p>
         </AnimatedReveal>
         <AnimatedReveal delay={0.15}>
-          <h2 className="text-6xl md:text-7xl font-black uppercase tracking-tighter text-[#1040C0]">
+          <h2 className="text-7xl font-black uppercase tracking-tighter text-[#1040C0]">
             Flood Fill
           </h2>
         </AnimatedReveal>
         <AnimatedReveal delay={0.4}>
-          <p className="text-xl md:text-2xl text-[#121212]/60 font-medium max-w-4xl leading-relaxed">
+          <p className="text-2xl text-[#121212]/60 font-medium max-w-4xl leading-relaxed">
             One of the most classic and widely used methods for maze-solving in Micromouse.
             It assigns{" "}
             <span className="text-[#121212] font-bold">distance values</span>{" "}
@@ -41,7 +41,7 @@ export default function Slide05FloodFillOverview() {
                 row.map((val, c) => (
                   <div
                     key={`${r}-${c}`}
-                    className="w-14 h-14 md:w-16 md:h-16 flex items-center justify-center font-mono text-xl font-bold border-2 border-[#121212]"
+                    className="w-16 h-16 flex items-center justify-center font-mono text-xl font-bold border-2 border-[#121212]"
                     style={{
                       backgroundColor:
                         val === 0

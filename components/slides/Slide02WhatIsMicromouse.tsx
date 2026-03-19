@@ -14,18 +14,18 @@ export default function Slide02WhatIsMicromouse() {
     <SlideContainer>
       <div className="flex flex-col items-center text-center gap-10 max-w-6xl w-full">
         <AnimatedReveal>
-          <h2 className="text-5xl md:text-6xl font-black uppercase tracking-tighter">
+          <h2 className="text-6xl font-black uppercase tracking-tighter">
             What is <span className="text-[#1040C0]">Micromouse</span>?
           </h2>
         </AnimatedReveal>
 
         <AnimatedReveal delay={0.2}>
-          <p className="text-xl md:text-2xl text-[#121212]/60 max-w-3xl font-medium">
+          <p className="text-2xl text-[#121212]/60 max-w-3xl font-medium">
             An international robotics competition since the late 1970s where a fully autonomous robot solves a maze in the shortest possible time
           </p>
         </AnimatedReveal>
 
-        <StaggerContainer className="grid grid-cols-2 md:grid-cols-4 gap-5 w-full mt-4" staggerDelay={0.15} baseDelay={0.4}>
+        <StaggerContainer className="grid grid-cols-4 gap-5 w-full mt-4" staggerDelay={0.15} baseDelay={0.4}>
           {[
             { icon: <BsGrid3X3Gap size={28} />, title: "16 × 16 maze", desc: "9 × 9 cm cells, up to 32 × 32", color: "#1040C0" },
             { icon: <FaRobot size={28} />, title: "Fully autonomous", desc: "Explore, map & find shortest path", color: "#D02020" },

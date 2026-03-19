@@ -32,13 +32,13 @@ export default function Slide08FloodFillStrengths() {
     <SlideContainer>
       <div className='flex flex-col items-center gap-10 max-w-6xl w-full'>
         <AnimatedReveal>
-          <h2 className='text-5xl md:text-6xl font-black uppercase tracking-tighter text-center'>
+          <h2 className='text-6xl font-black uppercase tracking-tighter text-center'>
             Flood Fill <span className='text-[#1040C0]'>Strengths</span>
           </h2>
         </AnimatedReveal>
 
         <StaggerContainer
-          className='grid grid-cols-1 md:grid-cols-3 gap-4 w-full'
+          className='grid grid-cols-3 gap-4 w-full'
           staggerDelay={0.12}
           baseDelay={0.3}
         >

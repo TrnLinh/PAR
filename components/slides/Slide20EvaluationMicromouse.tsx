@@ -25,7 +25,7 @@ export default function Slide20EvaluationMicromouse() {
       <div className='flex flex-col items-center gap-5 max-w-6xl w-full'>
         <AnimatedReveal>
           <div className='text-center space-y-3'>
-            <h2 className='text-5xl md:text-6xl font-black uppercase tracking-tighter'>
+            <h2 className='text-6xl font-black uppercase tracking-tighter'>
               Evaluation of Micromouse
               <span className='block text-[#D02020]'>
                 as a Robotics Platform
@@ -44,7 +44,7 @@ export default function Slide20EvaluationMicromouse() {
                 {strengths.map((point) => (
                   <li
                     key={point}
-                    className='flex items-start gap-3 text-[0.97rem] md:text-[1rem] font-semibold text-[#121212]/72 leading-relaxed'
+                    className='flex items-start gap-3 text-[1rem] font-semibold text-[#121212]/72 leading-relaxed'
                   >
                     <span className='mt-2 h-2.5 w-2.5 shrink-0 border-2 border-[#121212] bg-[#1040C0]' />
                     <span>{point}</span>
@@ -63,7 +63,7 @@ export default function Slide20EvaluationMicromouse() {
                 {weaknesses.map((point) => (
                   <li
                     key={point}
-                    className='flex items-start gap-3 text-[0.97rem] md:text-[1rem] font-semibold text-[#121212]/72 leading-relaxed'
+                    className='flex items-start gap-3 text-[1rem] font-semibold text-[#121212]/72 leading-relaxed'
                   >
                     <span className='mt-2 h-2.5 w-2.5 shrink-0 border-2 border-[#121212] bg-[#F0C020]' />
                     <span>{point}</span>
@@ -83,7 +83,7 @@ export default function Slide20EvaluationMicromouse() {
               {evaluationPoints.map((point) => (
                 <li
                   key={point}
-                  className='flex items-start gap-3 text-[0.97rem] md:text-[1rem] font-semibold text-[#121212]/72 leading-relaxed'
+                  className='flex items-start gap-3 text-[1rem] font-semibold text-[#121212]/72 leading-relaxed'
                 >
                   <span className='mt-2 h-3 w-3 shrink-0 border-2 border-[#121212] bg-[#D02020]' />
                   <span>{point}</span>
