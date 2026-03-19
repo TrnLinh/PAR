@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-outfit);
+  --font-mono: var(--font-jetbrains);
+  --color-bg: #f0f0f0;
+  --color-bg-card: #ffffff;
+  --color-bg-card-hover: #e8e8e8;
+  --color-blue: #1040c0;
+  --color-blue-dim: #1040c044;
+  --color-yellow: #f0c020;
+  --color-yellow-dim: #f0c02044;
+  --color-red: #d02020;
+  --color-red-dim: #d0202044;
+  --color-green: #1040c0;
+  --color-black: #121212;
+  --color-surface: #e0e0e0;
+  --color-border: #121212;
+  --color-cyan: #1040c0;
+  --color-cyan-dim: #1040c044;
+  --color-amber: #f0c020;
+  --color-amber-dim: #f0c02044;
+  --color-magenta: #d02020;
+  --color-magenta-dim: #d0202044;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-bg);
+  overflow: hidden;
+  color: #121212;
+}
+
+.slide-container {
+  height: 100dvh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  padding: 2rem 3rem;
+  box-sizing: border-box;
+  background: #f0f0f0;
+  color: #121212;
+}
+
+.code-block {
+  font-family: var(--font-mono);
+  background: #ffffff;
+  border: 4px solid #121212;
+  border-radius: 0;
+  padding: 1.5rem 2rem;
+  font-size: 1.15rem;
+  line-height: 1.7;
+  overflow-x: auto;
+  box-shadow: 4px 4px 0px 0px #121212;
+  color: #121212;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #e0e0e0;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #121212;
+  border-radius: 0;
+}
