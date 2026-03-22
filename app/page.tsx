@@ -26,6 +26,7 @@ import Slide20EvaluationMicromouse from "@/components/slides/Slide20EvaluationMi
 import Slide21EvaluationAlgorithms from "@/components/slides/Slide21EvaluationAlgorithms";
 import Slide18Research from "@/components/slides/Slide18Research";
 import Slide19Takeaways from "@/components/slides/Slide19Takeaways";
+import SlideUseOfAI from "@/components/slides/SlideUseOfAI";
 import Slide20Conclusion from "@/components/slides/Slide20Conclusion";
 
 const slides = [
@@ -51,6 +52,7 @@ const slides = [
   Slide20EvaluationMicromouse,
   Slide21EvaluationAlgorithms,
   Slide18Research,
+  SlideUseOfAI,
   Slide20Conclusion,
 ];
 
