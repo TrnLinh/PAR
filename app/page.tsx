@@ -47,7 +47,6 @@ const slides = [
   Slide21EvaluationAlgorithms,
   Slide18WhyPARMatters,
   Slide19WhyRelevantToPAR,
-  Slide20EvaluationMicromouse,
   Slide17KeyInsight,
   Slide18Research,
   SlideUseOfAI,
