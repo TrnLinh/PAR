@@ -9,17 +9,17 @@ import {
 const questions = [
   {
     number: "01",
-    text: "What AI tools did you use and how did you use them?",
+    question: "What AI tools did you use and how did you use them?",
+    answer:
+      "ChatGPT Deep Search for researching the topic. Claude Opus 4.6 for building the presentation slides and implementing the algorithms.",
     color: "#1040C0",
   },
   {
     number: "02",
-    text: "What challenges did you face while using these tools?",
-    color: "#D02020",
-  },
-  {
-    number: "03",
-    text: "What is something you could not have done easily without the AI tool? Where did the AI tools help you the most?",
+    question:
+      "What is something you could not have done easily without the AI tool? Where did the AI tools help you the most?",
+    answer:
+      "AI made research significantly faster, made information summary much quicker, and made slide implementation far less tedious.",
     color: "#F0C020",
   },
 ];
@@ -41,16 +41,21 @@ export default function SlideUseOfAI() {
         >
           {questions.map((q) => (
             <StaggerItem key={q.number}>
-              <div className="flex items-start gap-5 p-5 bg-white border-4 border-[#121212] shadow-[6px_6px_0px_0px_#121212]">
+              <div className="flex items-start gap-5 p-6 bg-white border-4 border-[#121212] shadow-[6px_6px_0px_0px_#121212]">
                 <span
                   className="text-3xl font-black shrink-0 leading-none mt-1"
                   style={{ color: q.color }}
                 >
                   {q.number}
                 </span>
-                <p className="text-xl font-bold text-[#121212] leading-snug">
-                  {q.text}
-                </p>
+                <div className="flex flex-col gap-3">
+                  <p className="text-xl font-bold text-[#121212] leading-snug">
+                    {q.question}
+                  </p>
+                  <p className="text-lg text-[#121212]/70 leading-relaxed">
+                    {q.answer}
+                  </p>
+                </div>
               </div>
             </StaggerItem>
           ))}
