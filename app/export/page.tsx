@@ -38,16 +38,15 @@ const slides = [
   Slide12DijkstraDemo,
   Slide13DijkstraStrengths,
   Slide14DijkstraWeaknesses,
-  Slide15Comparison,
-  Slide16Race,
-  Slide17KeyInsight,
+  Slide21EvaluationAlgorithms,
   Slide18WhyPARMatters,
   Slide19WhyRelevantToPAR,
   Slide20EvaluationMicromouse,
-  Slide21EvaluationAlgorithms,
+  Slide17KeyInsight,
   Slide18Research,
   SlideUseOfAI,
   Slide20Conclusion,
+  Slide16Race,
 ];
 
 export default function ExportPage() {
