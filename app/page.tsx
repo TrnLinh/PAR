@@ -48,6 +48,8 @@ const slides = [
   Slide18WhyPARMatters,
   Slide19WhyRelevantToPAR,
   Slide17KeyInsight,
+  Slide20EvaluationMicromouse,
+  Slide19Takeaways,
   Slide18Research,
   SlideUseOfAI,
   Slide20Conclusion,
